@@ -1,0 +1,46 @@
+<html>
+    <head>
+        <title></title>
+    </head>
+    <style>
+
+        /* before */
+        .note::before {
+            content: "note";
+            font-weight: bold;
+            color: red;
+        }
+
+        /* after */
+        .note::after {
+            content: "end of note";
+            font-weight: bold;
+            color: blue;
+        }
+
+        /* first-letter */
+        .story::first-letter {
+            color: red;
+            font-weight: bold;
+        }
+
+        /* first-line */
+        .content::first-line {
+            color: green;
+            font-weight: bold;
+        }
+
+        /* selection */
+        p::selection {
+            background: red;
+            color: white;
+        }
+
+    </style>
+    <body>
+        <p class="note"> * This is a note * </p>
+        <p class="story">Once upon a time , there were a brave knite.</p>
+        <p class="content">This is the first line of a paragraph and the rest continues on the next line.</p>
+        <p>Select this text to see the effect</p>
+    </body>
+</html>

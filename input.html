@@ -1,0 +1,79 @@
+<html>
+    <head>
+        <title>
+
+        </title>
+    </head>
+    <body>
+        
+        <!-- text input -->
+        <label for="fname">First Name:</label>
+        <input type="text" name="fname"  size="20" placeholder="Enter your first name" maxlength="15"  required> <br><br>
+
+        <!-- email input -->
+        <label for="email">Email:</label>
+        <input type="email" name="email" placeholder="Enter your email" required><br><br>
+
+        <!-- number input -->
+        <label for="age">Age:</label>
+        <input type="number" name="age" min="12" max="100" required><br><br>
+
+        <!-- date input -->
+        <label for="birthdate">DOB:</label>
+        <input type="date" name="birthdate" required><br><br>
+
+        <!-- color input -->
+        <label for="favoritecolor">Favorite color:</label>
+        <input type="color" name="favoritecolor"><br><br>
+
+        <!-- checkbox input -->
+        <input type="checkbox" name="toppings" value="cheese"> Cheese <br>
+        <input type="checkbox" name="toppings" value="pepperoni"> Pepperoni <br>
+        <input type="checkbox" name="toppings" value="mushrooms"> mushrooms
+        <br><br>
+
+        <!-- radio input -->
+        <input type="radio" name="payment" value="credit">Credit Card <br>
+        <input type="radio" name="payment" value="paypal">Paypal <br>
+        <input type="radio" name="payment" value="bitcoin">Bitcoin
+        <br><br>
+
+        <!-- file upload -->
+        <label for="pic">First Name:</label>
+        <input type="file" name="pic" required> <br><br>
+
+        <!-- url input -->
+        <label for="url">Enter URL:</label>
+        <input type="url" name="url" placeholder="https://example.com" required><br><br>
+
+        <!-- range input -->
+        <label for="volume">Volume:</label>
+        <input type="range" name="volume" min="0" max="100" step="1"><br><br>
+
+        <!-- password input -->
+        <label for="password">Password:</label>
+        <input type="password" name="password" placeholder="Enter your password" required><br><br>
+
+        <!-- time input -->
+        <label for="meeting time">Time:</label>
+        <input type="time" name="meeting time" required><br><br>
+
+        <!-- text area -->
+        Address: <textarea rows="5" cols="25"></textarea><br><br>
+
+        <!-- list box (drop down box) -->
+        <select name="country">
+            <option value="usa" >USA</option>
+            <option value="uk">UK</option>
+            <option value="india">India</option>
+            <option value="australia">Australia</option>
+            <option value="canada">Canada</option>
+        </select><br><br>
+
+        <!-- button -->
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+        <button type="button" onclick="alert('Hello!')">Click Me!</button>
+        
+    </body>
+</html>

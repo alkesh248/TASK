@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        .about-section {
+            display: flex;              /* enables side-by-side layout */
+            align-items: center;        /* vertically centers text and image */
+            justify-content: space-between; /* space between text and image */
+            padding: 20px;
+        }
+
+        .about-text {
+            padding: 200px 50px;             
+        }
+
+        .about-text h1 {
+            color: orange;
+        }
+
+        .about-text button {
+            margin-top: 10px;
+            padding: 10px 20px;
+            background-color:black;
+            border: none;
+            color: white;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .about-text button:hover{
+            background-color: orange;
+        }
+
+        .about-section img{
+            width: 500px;
+            height: auto;               /* adjust image size */
+            border-radius: 10px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="about-section">
+        <div class="about-text">
+            <h1>ABOUT US</h1>
+            <p>Full cleaning and housekeeping services for companies and <br>households.</p>
+            <p>Lorem Ipsum is simply dummy text of the printing and typesetting <br>industry. 
+                Lorem Ipsum has been the industry's standard dummy <br>text.Lorem Ipsum is simply</p>
+            <button>Read More</button>
+        </div>
+
+        <div class="about-image">
+            <img src="coffie3.jpeg" alt="About us image">
+        </div>
+    </div>
+
+</body>
+</html>
